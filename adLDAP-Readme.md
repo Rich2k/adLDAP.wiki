@@ -8,7 +8,7 @@ The information you can retrieve from Active Directory is as useful as you make 
 
 ### Key Features
 
-Take a look at the [documentation](http://adldap.sourceforge.net/wiki/doku.php?id=documentation), however here are some of the key features
+Take a look at the [documentation](adLDAP-Developer-API-Reference), however here are some of the key features
 
 * User authentication
 * Group management
