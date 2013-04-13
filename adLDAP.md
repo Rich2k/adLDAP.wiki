@@ -18,4 +18,4 @@ Take a look at the [documentation](http://adldap.sourceforge.net/wiki/doku.php?i
 
 ### License
 
-adLDAP is open source software and is released under the GNU Lesser General Public License.
+adLDAP is open source software and is released under the [GNU Lesser General Public License](License).
