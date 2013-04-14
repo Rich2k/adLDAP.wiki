@@ -36,7 +36,7 @@ It would be better to wrap it in a try/catch though
 
 You can alternatively override the configuration when the class is called by specifying an array with the options.
 
-Called like z``adldap = new adLDAP($options);`` Where ``$options`` is an array with one or more of the following keys
+You can call adLDAP as follows ``$adldap = new adLDAP($options);`` where ``$options`` is an array with one or more of the following keys
 
 ``accountSuffix baseDn domainControllers adminUsername adminPassword realPrimaryGroup useSSL useTLS recursiveGroups adPort``
 
