@@ -15,7 +15,7 @@ Version 4.0 of adLDAP is a complete re-write of the library and is **not** backw
 
 ## Using adLDAP
 
-Read the documentation on [connecting and disconnecting](http://adldap.sourceforge.net/wiki/doku.php?id=documentation_connections) from your domain controller for more information on different ways of calling adLDAP.
+Read the documentation on [connecting and disconnecting](Connecting-and-Disconnecting) from your domain controller for more information on different ways of calling adLDAP.
 
 1. Copy the contents of the ``src`` folder to your server
 2. Edit the [configuring variables](http://adldap.sourceforge.net/wiki/doku.php?id=documentation_configuration) in the class itself if you so wish to
@@ -40,13 +40,13 @@ You can call adLDAP as follows ``$adldap = new adLDAP($options);`` where ``$opti
 
 ``accountSuffix baseDn domainControllers adminUsername adminPassword realPrimaryGroup useSSL useTLS recursiveGroups adPort``
 
-See the '[examples](http://adldap.sourceforge.net/wiki/doku.php?id=documentation_examples)' and '[connecting and disconnecting](http://adldap.sourceforge.net/wiki/doku.php?id=documentation_connections)' section for more information
+See the '[examples](http://adldap.sourceforge.net/wiki/doku.php?id=documentation_examples)' and '[connecting and disconnecting](Connecting-and-Disconnecting)' section for more information
 
 ## API Function Reference Guide
 
 ### Calling adLDAP
 
-  * [connecting and disconnecting](http://adldap.sourceforge.net/wiki/doku.php?id=documentation_connections)
+  * [connecting and disconnecting](Connecting-and-Disconnecting)
 
 ### Configuration
 
