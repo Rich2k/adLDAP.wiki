@@ -86,3 +86,45 @@ If the compile process doesn't produce the .so file, and you get an error someth
     .
     make: *** [install] Error 1
 
+### Sites added to the Intranet zone in group policy are not taking effect on the client
+
+When security zone settings are set using Group Policy, it imports settings from the GP Admins computer. If you have Enhanced Security Configuration (ESC) installed, the settings will only take effect on other computers with ESC installed. If you don't have ESC installed, the settings will only take effect on other computers without ESC installed. In this situation, ESC was not installed on the GP Admins computer, and was also not installed on the intended destination, but the GP settings would still not take effect.
+
+IE stores its security zone site information in the registry under two separate keys depending if Enhanced Security Configuration is installed.
+
+If ESC is enabled, this information is stored under:
+
+`HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap\EscDomainsz
+
+If ESC is disabled, this information is stored under
+
+`HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap\Domains`
+
+The server still retains a registry setting which takes effect on new roaming profiles:
+
+`HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Terminal Server\Install\
+  Software\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap]\"IEHarden"=dword:00000001`
+
+#### Solution:
+
+Some sites recommended setting the IEHarden value to 0, although we removed the IEHarden value entirely. Remove this value (or set to 0) from all user profiles (via login script):
+
+`HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap "IEHarden"=dword:00000001`
+
+Remove this value (or set to 0) from all terminal servers:
+
+    HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Terminal Server\Install\
+      Software\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap
+      "IEHarden"=dword:00000001
+
+### TortoiseSVN
+
+TortoiseSVN (or the neon library it uses for WebDAV) seem to not like mod_auth_ntlm_winbind - it will authenticate, but only download 4-5 files while loading out the error logs with messages like this:
+
+    libsmb/ntlmssp.c:ntlmssp_update(334)
+      got NTLMSSP command 3, expected 1 
+
+As described here: http://svn.haxx.se/tsvnusers/archive-2008-10/0001.shtml
+
+The error message explained here (half-way through): http://webui.sourcelabs.com/samba/mail/dev/threads/mod_auth_ntlm_winbind_build.meta
+
