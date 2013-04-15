@@ -16,7 +16,7 @@ Take a look at the [documentation](adLDAP-Developer-API-Reference), however here
 * Contact management
 * Exchange mailbox creation
 
-### Helpful pages
+### Wiki index
 
 * [API Documentation](adLDAP-Developer-API-Reference)
 * [Frequently Asked Questions](FAQ)
