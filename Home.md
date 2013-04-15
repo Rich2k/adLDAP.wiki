@@ -19,12 +19,12 @@ Take a look at the [documentation](https://github.com/Rich2k/adLDAP/wiki/adLDAP-
 ### Wiki index
 
 * [API Documentation](https://github.com/Rich2k/adLDAP/wiki/adLDAP-Developer-API-Reference)
-* [Frequently Asked Questions](FAQ)
-* [LDAP Over SSL](LDAP-over-SSL)
-* [Seamless Authentication](Seamless-authentication)
-* [Configuring Apache](Apache-configuration)
+* [Frequently Asked Questions](https://github.com/Rich2k/adLDAP/wiki/FAQ)
+* [LDAP Over SSL](https://github.com/Rich2k/adLDAP/wiki/LDAP-over-SSL)
+* [Seamless Authentication](https://github.com/Rich2k/adLDAP/wiki/Seamless-authentication)
+* [Configuring Apache](https://github.com/Rich2k/adLDAP/wiki/Apache-configuration)
 * [Code Examples](http://adldap.sourceforge.net/wiki/doku.php?id=documentation_examples)
 
 ### License
 
-adLDAP is open source software and is released under the [GNU Lesser General Public License](License).
+adLDAP is open source software and is released under the [GNU Lesser General Public License](https://github.com/Rich2k/adLDAP/wiki/License).
