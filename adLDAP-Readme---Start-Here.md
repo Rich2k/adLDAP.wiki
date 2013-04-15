@@ -20,7 +20,7 @@ Take a look at the [documentation](adLDAP-Developer-API-Reference), however here
 
 * [API Documentation](adLDAP-Developer-API-Reference)
 * [Frequently Asked Questions](FAQ)
-* [LDAP Over SSL)(LDAP-over-SSL)
+* [LDAP Over SSL](LDAP-over-SSL)
 * [Seamless Authentication](Seamless-authentication)
 * [Configuring Apache](Apache-configuration)
 * [Code Examples](http://adldap.sourceforge.net/wiki/doku.php?id=documentation_examples)
