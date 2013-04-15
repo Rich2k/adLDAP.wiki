@@ -8,7 +8,7 @@ The information you can retrieve from Active Directory is as useful as you make 
 
 ### Key Features
 
-Take a look at the [documentation](adLDAP-Developer-API-Reference), however here are some of the key features
+Take a look at the [documentation](https://github.com/Rich2k/adLDAP/wiki/adLDAP-Developer-API-Reference), however here are some of the key features
 
 * User authentication
 * Group management
@@ -18,7 +18,7 @@ Take a look at the [documentation](adLDAP-Developer-API-Reference), however here
 
 ### Wiki index
 
-* [API Documentation](adLDAP-Developer-API-Reference)
+* [API Documentation](https://github.com/Rich2k/adLDAP/wiki/adLDAP-Developer-API-Reference)
 * [Frequently Asked Questions](FAQ)
 * [LDAP Over SSL](LDAP-over-SSL)
 * [Seamless Authentication](Seamless-authentication)
