@@ -18,7 +18,7 @@ Version 4.0 of adLDAP is a complete re-write of the library and is **not** backw
 Read the documentation on [connecting and disconnecting](Connecting-and-Disconnecting) from your domain controller for more information on different ways of calling adLDAP.
 
 1. Copy the contents of the ``src`` folder to your server
-2. Edit the [configuring variables](http://adldap.sourceforge.net/wiki/doku.php?id=documentation_configuration) in the class itself if you so wish to
+2. Edit the [configuring variables](Configuration-Settings) in the class itself if you so wish to
 3. From your script add the following code
 
     require_once(dirname(__FILE__) . '/adLDAP.php');
@@ -50,7 +50,7 @@ See the '[examples](http://adldap.sourceforge.net/wiki/doku.php?id=documentation
 
 ### Configuration
 
-  * [Configuration Settings](http://adldap.sourceforge.net/wiki/doku.php?id=documentation_configuration)
+  * [Configuration Settings](Configuration-Settings)
   * [Configuration Overloading](http://adldap.sourceforge.net/wiki/doku.php?id=documentation_overloading)
 
 ### Functions
