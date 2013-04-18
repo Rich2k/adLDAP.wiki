@@ -23,7 +23,7 @@ Take a look at the [documentation](https://github.com/Rich2k/adLDAP/wiki/adLDAP-
 * [LDAP Over SSL](https://github.com/Rich2k/adLDAP/wiki/LDAP-over-SSL)
 * [Seamless Authentication](https://github.com/Rich2k/adLDAP/wiki/Seamless-authentication)
 * [Configuring Apache](https://github.com/Rich2k/adLDAP/wiki/Apache-configuration)
-* [Code Examples](http://adldap.sourceforge.net/wiki/doku.php?id=documentation_examples)
+* [Code Examples](https://github.com/Rich2k/adLDAP/wiki/Code-examples)
 
 ### License
 
