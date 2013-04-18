@@ -28,3 +28,5 @@ Take a look at the [documentation](https://github.com/Rich2k/adLDAP/wiki/adLDAP-
 ### License
 
 adLDAP is open source software and is released under the [GNU Lesser General Public License](https://github.com/Rich2k/adLDAP/wiki/License).
+
+Copyright © 2006-2013 Scott Barnett, Richard Hyland. All rights reserved.
