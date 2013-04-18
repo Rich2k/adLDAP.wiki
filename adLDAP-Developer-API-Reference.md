@@ -64,7 +64,7 @@ See the '[examples](http://adldap.sourceforge.net/wiki/doku.php?id=documentation
 
 ### Error Handling
 
-  * [Error Messages and Exceptions](http://adldap.sourceforge.net/wiki/doku.php?id=documentation_error_handling)
+  * [Error Messages and Exceptions](Error-handling)
 
 ### Active Directory Schema
 
