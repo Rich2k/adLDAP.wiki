@@ -74,5 +74,5 @@ See the '[examples](http://adldap.sourceforge.net/wiki/doku.php?id=documentation
 
   * [Examples](Code-examples)
   * [Changelog](Changelog)
-  * [Accented Characters](http://adldap.sourceforge.net/wiki/doku.php?id=documentation_accentedcharacters)
+  * [Accented Characters](Accented-characters)
   * [Active Directory Paging Support](http://adldap.sourceforge.net/wiki/doku.php?id=documentation_pagingsupport)
