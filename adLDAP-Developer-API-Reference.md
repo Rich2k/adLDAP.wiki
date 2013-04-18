@@ -72,7 +72,7 @@ See the '[examples](http://adldap.sourceforge.net/wiki/doku.php?id=documentation
 
 ### Miscellaneous
 
-  * [Examples](http://adldap.sourceforge.net/wiki/doku.php?id=documentation_examples)
+  * [Examples](Code-examples)
   * [Changelog](http://adldap.sourceforge.net/wiki/doku.php?id=api_changelog)
   * [Accented Characters](http://adldap.sourceforge.net/wiki/doku.php?id=documentation_accentedcharacters)
   * [Active Directory Paging Support](http://adldap.sourceforge.net/wiki/doku.php?id=documentation_pagingsupport)
